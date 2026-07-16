@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- Updated the CI Node.js setup action to version 7.
+
+### Fixed
+
+- Read hook settings through one verified, no-follow file handle to prevent path replacement races.
+
 ## [0.1.0] - 2026-07-16
 
 ### Added

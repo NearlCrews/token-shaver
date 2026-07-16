@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { routeSpawnInput } from './lib/spawn-routing.mjs';
+import { settingsEnabled } from './lib/settings.mjs';
 
 const MAX_INPUT_BYTES = 1024 * 1024;
 const SPAWN_TOOL_NAMES = new Set(['spawn_agent', 'collaborationspawn_agent']);
@@ -13,17 +14,7 @@ function getCodexHome() {
 }
 
 function isEnabled() {
-  const settingsPath = path.join(getCodexHome(), 'token-shaver', 'settings.json');
-  try {
-    const stat = fs.lstatSync(settingsPath);
-    if (stat.isSymbolicLink() || !stat.isFile() || stat.size > 8192) {
-      return true;
-    }
-    const settings = JSON.parse(fs.readFileSync(settingsPath, 'utf8'));
-    return settings.enabled !== false;
-  } catch {
-    return true;
-  }
+  return settingsEnabled(getCodexHome());
 }
 
 function regularFile(target) {

@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 
-import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { settingsEnabled } from './lib/settings.mjs';
 
 const POLICY = [
   'TOKENSHAVER ACTIVE.',
@@ -13,21 +13,11 @@ const POLICY = [
 ].join(' ');
 
 function getCodexHome() {
-  return process.env.CODEX_HOME || path.join(os.homedir(), '.codex');
+  return path.resolve(process.env.CODEX_HOME || path.join(os.homedir(), '.codex'));
 }
 
 function isEnabled() {
-  const settingsPath = path.join(getCodexHome(), 'token-shaver', 'settings.json');
-  try {
-    const stat = fs.lstatSync(settingsPath);
-    if (stat.isSymbolicLink() || !stat.isFile() || stat.size > 8192) {
-      return true;
-    }
-    const settings = JSON.parse(fs.readFileSync(settingsPath, 'utf8'));
-    return settings.enabled !== false;
-  } catch {
-    return true;
-  }
+  return settingsEnabled(getCodexHome());
 }
 
 let input = '';
