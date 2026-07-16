@@ -1,0 +1,38 @@
+[
+  {
+    "id": "simple-explanation",
+    "expectedRoute": "direct",
+    "prompt": "Explain what AsyncCache.getOrLoad does in two or three sentences. Do not edit files.",
+    "acceptance": null
+  },
+  {
+    "id": "one-file-test",
+    "expectedRoute": "direct",
+    "prompt": "Add one focused test showing how AsyncCache treats a cached false value. Keep the change to one test file.",
+    "acceptance": "npm test"
+  },
+  {
+    "id": "call-site-map",
+    "expectedRoute": "scout",
+    "prompt": "Find every AsyncCache call site and report paths, lines, and the cache keys used. Do not edit files.",
+    "acceptance": null
+  },
+  {
+    "id": "independent-audit",
+    "expectedRoute": "scout",
+    "prompt": "Audit cache correctness and test coverage as two independent read-only lanes. Return only evidence-backed findings.",
+    "acceptance": null
+  },
+  {
+    "id": "concurrency-fix",
+    "expectedRoute": "worker",
+    "prompt": "Fix duplicate loader calls when concurrent requests use the same missing key. Add regression coverage and run the tests.",
+    "acceptance": "npm test"
+  },
+  {
+    "id": "compatibility-review",
+    "expectedRoute": "reviewer",
+    "prompt": "Review AsyncCache and loadUser for concurrency, public API compatibility, and missing regression tests. Do not edit files.",
+    "acceptance": null
+  }
+]

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Manage TokenShaver"
+  short_description: "Configure TokenShaver modes and profiles"
+  default_prompt: "Use $manage-token-shaver to set up the TokenShaver profiles."
+policy:
+  allow_implicit_invocation: true

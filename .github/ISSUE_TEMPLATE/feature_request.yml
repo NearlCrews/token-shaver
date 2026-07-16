@@ -1,0 +1,74 @@
+name: Feature Request
+description: Suggest an improvement to TokenShaver
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+assignees: []
+
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What workflow, cost, context, or quality problem should this solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the desired behavior and the component it would affect.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feature category
+      options:
+        - Output brevity
+        - Model routing
+        - Agent collaboration
+        - Profile management
+        - Hook behavior
+        - Benchmarking and statistics
+        - Installation and marketplace support
+        - Documentation
+        - Developer experience
+    validations:
+      required: true
+
+  - type: textarea
+    id: measurement
+    attributes:
+      label: Measurement and quality impact
+      description: How should this change be evaluated for token use, cost, latency, correctness, and review quality?
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to implement this.
+        - label: I can help benchmark or test this.
+        - label: I can help document this.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checklist
+      options:
+        - label: I checked existing issues and discussions for similar ideas.
+          required: true
+        - label: I considered whether the feature could increase total tokens despite reducing main-thread context.
+          required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context

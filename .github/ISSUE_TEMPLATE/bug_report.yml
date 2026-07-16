@@ -1,0 +1,132 @@
+name: Bug Report
+description: Report a bug or unexpected behavior
+title: "[Bug]: "
+labels: ["bug", "triage"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Remove credentials, proprietary source, and personal information before sharing prompts, logs, settings, or benchmark output.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug description
+      description: What went wrong, in one or two sentences?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Session policy hook
+        - Delegated-task routing hook
+        - Agent profile management
+        - Mode control
+        - Token benchmark runner or analyzer
+        - Plugin or marketplace installation
+        - Skill instructions
+        - Documentation
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Install TokenShaver version X.Y.Z
+        2. Run command or prompt ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Include only decisive output, and redact credentials and private repository content.
+      render: shell
+
+  - type: input
+    id: token-shaver-version
+    attributes:
+      label: TokenShaver version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: codex-version
+    attributes:
+      label: Codex version
+      description: Run `codex --version`.
+    validations:
+      required: true
+
+  - type: input
+    id: node-version
+    attributes:
+      label: Node.js version
+      description: Run `node --version`.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Codex surface
+      options:
+        - CLI
+        - Codex app
+        - IDE extension
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Linux
+        - macOS
+        - Windows
+        - Other
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checklist
+      options:
+        - label: I checked existing issues for duplicates.
+          required: true
+        - label: I removed credentials, proprietary source, and personal information.
+          required: true
+        - label: I ran `npm run profiles -- doctor` when the issue involves routing profiles.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context

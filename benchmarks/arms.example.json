@@ -1,0 +1,17 @@
+{
+  "baseline": {
+    "codexHome": "/absolute/path/to/isolated-baseline-codex-home",
+    "promptPrefix": "Use stock Codex behavior. Do not apply token-shaver skills or profiles.",
+    "bypassHookTrust": false
+  },
+  "brevity": {
+    "codexHome": "/absolute/path/to/isolated-brevity-codex-home",
+    "promptPrefix": "Apply the installed professional brevity policy without custom routed profiles.",
+    "bypassHookTrust": false
+  },
+  "router": {
+    "codexHome": "/absolute/path/to/isolated-router-codex-home",
+    "promptPrefix": "Apply the installed token-efficient coding skill and its routed profiles.",
+    "bypassHookTrust": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "token-shaver-marketplace",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Codex marketplace for the TokenShaver plugin.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "audit:runtime": "npm audit --omit=dev",
+    "benchmark": "node benchmarks/run.mjs",
+    "benchmark:analyze": "node benchmarks/analyze.mjs",
+    "check": "npm run validate && npm test",
+    "mode": "node plugins/token-shaver/scripts/mode.mjs",
+    "profiles": "node plugins/token-shaver/scripts/manage-profiles.mjs",
+    "test": "node --test",
+    "validate": "node scripts/validate-repository.mjs",
+    "verify": "npm run check && npm run audit:runtime"
+  },
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Nearl Crews",
+    "email": "NearlCrews@users.noreply.github.com",
+    "url": "https://github.com/NearlCrews"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NearlCrews/token-shaver.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NearlCrews/token-shaver/issues"
+  },
+  "homepage": "https://github.com/NearlCrews/token-shaver#readme",
+  "keywords": [
+    "codex",
+    "plugin",
+    "token-efficiency",
+    "model-routing",
+    "subagents"
+  ]
+}

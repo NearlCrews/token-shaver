@@ -1,0 +1,37 @@
+{
+  "name": "token-shaver",
+  "version": "0.1.0+codex.20260716042604",
+  "description": "Professional brevity and selective model routing for Codex coding work.",
+  "author": {
+    "name": "Nearl Crews",
+    "email": "NearlCrews@users.noreply.github.com",
+    "url": "https://github.com/NearlCrews"
+  },
+  "homepage": "https://github.com/NearlCrews/token-shaver",
+  "repository": "https://github.com/NearlCrews/token-shaver",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "coding",
+    "tokens",
+    "subagents",
+    "model-routing"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "TokenShaver",
+    "shortDescription": "Use fewer tokens without sacrificing coding quality.",
+    "longDescription": "Keeps Codex communication concise and routes bounded work to fast or deep custom agents only when delegation is worthwhile.",
+    "developerName": "Nearl Crews",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://github.com/NearlCrews/token-shaver",
+    "defaultPrompt": [
+      "Complete this coding task with TokenShaver routing.",
+      "Set up the TokenShaver agent profiles.",
+      "Show the TokenShaver status."
+    ]
+  }
+}

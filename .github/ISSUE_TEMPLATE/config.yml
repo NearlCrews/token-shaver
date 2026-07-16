@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or discussion
+    url: https://github.com/NearlCrews/token-shaver/discussions
+    about: Ask a question, discuss routing behavior, or share benchmark results.
+  - name: Security vulnerability
+    url: https://github.com/NearlCrews/token-shaver/security/advisories/new
+    about: Report a vulnerability privately. Do not open a public issue.
